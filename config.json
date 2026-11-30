@@ -1,0 +1,73 @@
+{
+  "engine_enabled": true,
+  "interstitial_every_n_actions": 3,
+  "interstitial_every_n_actions_max": 5,
+  "interstitial_min_interval_ms": 60000,
+  "interstitial_min_watch_ms": 5000,
+  "rewarded_min_watch_ms": 15000,
+  "creatives": [
+    {
+      "id": "cross_promo_banner_1",
+      "format": "image",
+      "placements": [
+        "banner"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11981-CoinStrike_house_ad/media/banner_1.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "",
+      "store_url": "",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_1",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11981-CoinStrike_house_ad/media/slide_1.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "",
+      "store_url": "",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_2",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11981-CoinStrike_house_ad/media/slide_2.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "",
+      "store_url": "",
+      "weight": 1
+    },
+    {
+      "id": "cross_promo_slide_3",
+      "format": "image",
+      "placements": [
+        "interstitial",
+        "rewarded"
+      ],
+      "image_url": "https://vachek-hooves.github.io/11981-CoinStrike_house_ad/media/slide_3.png",
+      "icon_url": "",
+      "title": "",
+      "body": "",
+      "cta_text": "PLAY",
+      "bundle_id": "",
+      "store_url": "",
+      "weight": 1
+    }
+  ]
+}
