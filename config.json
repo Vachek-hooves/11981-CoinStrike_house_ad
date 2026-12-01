@@ -1,8 +1,8 @@
 {
   "engine_enabled": true,
-  "interstitial_every_n_actions": 3,
-  "interstitial_every_n_actions_max": 5,
-  "interstitial_min_interval_ms": 60000,
+  "interstitial_every_n_actions": 4,
+  "interstitial_every_n_actions_max": 6,
+  "interstitial_min_interval_ms": 0,
   "interstitial_min_watch_ms": 5000,
   "rewarded_min_watch_ms": 15000,
   "creatives": [
@@ -33,8 +33,8 @@
       "title": "",
       "body": "",
       "cta_text": "PLAY",
-      "bundle_id": "",
-      "store_url": "",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
       "weight": 1
     },
     {
@@ -49,8 +49,8 @@
       "title": "",
       "body": "",
       "cta_text": "PLAY",
-      "bundle_id": "",
-      "store_url": "",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
       "weight": 1
     },
     {
@@ -65,8 +65,8 @@
       "title": "",
       "body": "",
       "cta_text": "PLAY",
-      "bundle_id": "",
-      "store_url": "",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
       "weight": 1
     }
   ]
