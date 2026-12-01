@@ -17,8 +17,8 @@
       "title": "",
       "body": "",
       "cta_text": "PLAY",
-      "bundle_id": "",
-      "store_url": "",
+      "bundle_id": "com.market.nook.oct",
+      "store_url": "https://play.google.com/store/apps/details?id=com.market.nook.oct",
       "weight": 1
     },
     {
